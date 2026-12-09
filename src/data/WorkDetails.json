@@ -26,11 +26,11 @@
            
         ]
         },
-    "title": "Project Management",
+    "title": "Event Associate",
     "company": "Upscale House Project",
     "location": "Bandung, Indonesia",
     "type": "Full-time",
-    "overview": "E-commerce in Amazon, eBay, TikTok and, Shopee operations. Manages everything from product listings to campaign execution, ensuring brands stand out in crowded marketplaces. Collaborates with creative teams to produce platform-optimized content that drives traffic and sales.",
+    "overview": "Assisted in planning, organizing, and executing events and brand activation campaigns.",
     
     "responsibilities": [
       "Led international client meetings traveling cities to consult with key stakeholders, align strategies, and strengthen business partnerships",
@@ -69,15 +69,14 @@
            
         ]
     },
-    "title": "Corporate Marketing Communication",
+    "title": "Event Associate",
     "company": "Biensi Fesyenindo / ThreeSeconds",
     "location": "Bandung, Indonesia",
     "type": "Full-time",
-    "overview": "Generated over Rp 200 million (~$11,860 USD) in sales during a single 5-hour TikTok live stream through high-energy hosting and strategic product promotion while serving as team mentor for new hires.",
+    "overview": "Oversaw event budgets, expense tracking, resource allocation, and operational requirements.",
     
     "responsibilities": [
-      "Hosted daily 5-hour TikTok live streams showcasing fashion products to thousands of concurrent viewers",
-      "Served as team mentor, guiding new hires through live hosting techniques, audience engagement strategies, and e-commerce best practices",
+      "Managed e-commerce operations across multiple platforms, including TikTok and Shopee, ensuring seamless product listings, campaign execution, and brand visibility",
       "Generated over Rp 820 million (~$48,600 USD) in sales through targeted Shopee live stream campaigns, data analysis, and continuous optimization",
       "Appeared in product cata log content and campaign visuals, helping establish a consistent and relatable brand image",
       "Coordinated with inventory and logistics teams for real-time product availability during live events"
@@ -89,8 +88,8 @@
       { "metric": "15+", "label": "Mentored Hosts", "description": "Successfully trained new streaming talent on hosting techniques and engagement" }
     ],
     
-    "skills": ["Live Streaming", "Public Speaking", "Audience Engagement", "Sales Conversion", "Training & Development", "E-commerce Operations", "Brand Representation"],
-    "tools": ["TikTok Live", "Shopee Live", "OBS Studio", "E-commerce Dashboards"]
+    "skills": [ "Public Speaking", "Audience Engagement", "Sales Conversion", "Training & Development", "E-commerce Operations", "Brand Representation"],
+    "tools": [ "OBS Studio", "E-commerce Dashboards"]
   }
   
   

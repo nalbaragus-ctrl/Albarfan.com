@@ -4,10 +4,10 @@ import './App.css';
 const baseUrl = "https://photos.albarfan.com";
 const PHOTO = `${baseUrl}/Hero/albar.PNG`;
 const handleDownload = ()=> {
-  const cvUrl = "https://photos.albarfan.com/CV-NaufalAlbarAgus.pdf";
+  const cvUrl = "https://photos.albarfan.com/Event Project Manager - Naufal Albar Agus.pdf";
   const link =document.createElement('a');
   link.href =cvUrl;
-  link.download = "CV-NaufalAlbarAgus.pdf";
+  link.download = "Event Project Manager - Naufal Albar Agus.pdf";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
