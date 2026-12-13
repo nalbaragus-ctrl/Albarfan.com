@@ -4,10 +4,10 @@ import './App.css';
 const baseUrl = "https://photos.albarfan.com";
 const PHOTO = `${baseUrl}/Hero/albar.PNG`;
 const handleDownload = ()=> {
-  const cvUrl = "https://photos.albarfan.com/Event Project Manager - Naufal Albar Agus.pdf";
+  const cvUrl = "https://photos.albarfan.com/Event CV-NaufalAlbarAgus.pdf";
   const link =document.createElement('a');
   link.href =cvUrl;
-  link.download = "Event Project Manager - Naufal Albar Agus.pdf";
+  link.download = "Event CV-NaufalAlbarAgus.pdf";
   document.body.appendChild(link);
   link.click();
   document.body.removeChild(link);
@@ -25,16 +25,17 @@ function App() {
         <div className="hero-left">
           <span className="eyebrow">Portfolio</span>
           <h1 className="name">Naufal Albar Agus</h1>
-          <p className="job-title">Projects Management</p>
+          <p className="job-title">KOL Specialist | Project Management</p>
           <p className="description">
-            A tech-savvy bridging marketing and programming to build products that make sense for users.
-            From retail floor to worldwide E-commerce stages, I've learned that the best solutions come 
-            from understanding both sides of the story.
+            A results-driven KOL Specialist with experience in influencer management, digital marketing, and e-commerce campaigns. Skilled 
+in coordinating content creators, managing stakeholder relationships, monitoring campaign performance, and optimizing 
+strategies through data-driven insights. Strong understanding of social media trends, content development, and brand 
+communication across digital platforms..
           </p>
           <div className="hero-rule" />
           <div className="hero-stats">
             <div className="hero-stat">
-              <span className="hero-stat-num">1</span>
+              <span className="hero-stat-num">4</span>
               <span className="hero-stat-label">Years Experience</span>
             </div>
             <div className="hero-stat">
@@ -61,7 +62,7 @@ function App() {
                 <span className="button-text">Projects</span>
               </div>
             </a>
-              <div className="nav-button" onClick={handleDownload}>
+             <div className="nav-button" onClick={handleDownload}>
                 <div className="nav-button-top"></div>
                 <div className="nav-button-bottom">
                   <span className="button-text">DownloadCV</span>
